@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35919.96 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Recuperatiorio", "Recuperatiorio\Recuperatiorio.csproj", "{64285A6A-D10D-4CAE-A436-B6348FF56846}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ClassLibrary1", "ClassLibrary1\ClassLibrary1.csproj", "{77C5FC87-775F-4944-889A-24DBB9099563}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{64285A6A-D10D-4CAE-A436-B6348FF56846}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{64285A6A-D10D-4CAE-A436-B6348FF56846}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{64285A6A-D10D-4CAE-A436-B6348FF56846}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{64285A6A-D10D-4CAE-A436-B6348FF56846}.Release|Any CPU.Build.0 = Release|Any CPU
+		{77C5FC87-775F-4944-889A-24DBB9099563}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{77C5FC87-775F-4944-889A-24DBB9099563}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{77C5FC87-775F-4944-889A-24DBB9099563}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{77C5FC87-775F-4944-889A-24DBB9099563}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {3F2D7198-1C76-4201-9710-B659B607828C}
+	EndGlobalSection
+EndGlobal
